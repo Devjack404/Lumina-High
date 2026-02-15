@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berita & Pengumuman - SMA Modern Indonesia</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/news.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">SMA MODERN</a>
+            <ul class="nav-menu">
+                <li><a href="index.html#beranda" class="nav-link">Beranda</a></li>
+                <li><a href="index.html#profil" class="nav-link">Profil</a></li>
+                <li><a href="index.html#program" class="nav-link">Program</a></li>
+                <li><a href="index.html#galeri" class="nav-link">Galeri</a></li>
+                <li><a href="berita.html" class="nav-link active">Berita</a></li>
+                <li><a href="index.html#kontak" class="nav-link btn-cta-nav">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Berita & Pengumuman</h1>
+            <p class="page-subtitle">Informasi terbaru seputar kegiatan dan prestasi SMA Modern Indonesia</p>
+        </div>
+    </section>
+
+    <!-- News Form Section -->
+    <section class="section">
+        <div class="container">
+            <div class="news-form-wrapper">
+                <h2 class="form-title" id="formTitle">Tambah Berita Baru</h2>
+                <form id="newsForm" class="news-form">
+                    <input type="hidden" id="newsId" value="">
+
+                    <div class="form-group">
+                        <label for="newsTitle">Judul Berita</label>
+                        <input type="text" id="newsTitle" class="form-input" placeholder="Masukkan judul berita..."
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="newsDate">Tanggal</label>
+                        <input type="date" id="newsDate" class="form-input" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="newsContent">Isi Berita</label>
+                        <textarea id="newsContent" class="form-textarea" rows="6"
+                            placeholder="Tulis isi berita di sini..." required></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-save"></i> Simpan Berita
+                        </button>
+                        <button type="button" id="cancelBtn" class="btn btn-secondary" style="display: none;">
+                            <i class="fas fa-times"></i> Batal
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- News List Section -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Daftar Berita</h2>
+            </div>
+
+            <div id="newsList" class="news-grid">
+                <!-- News cards will be dynamically inserted here -->
+            </div>
+
+            <!-- Empty State -->
+            <div id="emptyState" class="empty-state" style="display: none;">
+                <i class="fas fa-newspaper"></i>
+                <p>Belum ada berita yang dipublikasikan.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="kontak" class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">SMA MODERN</a>
+                    <p>Membentuk Generasi Cerdas & Berkarakter.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="index.html#beranda">Beranda</a></li>
+                        <li><a href="index.html#profil">Profil</a></li>
+                        <li><a href="index.html#program">Program</a></li>
+                        <li><a href="index.html#galeri">Galeri</a></li>
+                        <li><a href="berita.html">Berita</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Hubungi Kami</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Jl. Pendidikan No. 123, Jakarta</li>
+                        <li><i class="fas fa-phone"></i> (021) 555-0123</li>
+                        <li><i class="fas fa-envelope"></i> info@smamodern.sch.id</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 SMA Swasta Modern Indonesia. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/news.js"></script>
+</body>
+
+</html>
