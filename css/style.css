@@ -1,5 +1,5 @@
 /* 
-   SMA Modern Theme 
+   Lumina High Theme 
    Style: Clean, Minimalist (Apple-inspired)
    Author: Antigravity
 */
@@ -7,24 +7,31 @@
 /* --- Variables & Branding --- */
 :root {
     /* Brand Colors */
-    --color-primary: #1D1D1F;      /* Deep Charcoal */
-    --color-bg: #FFFFFF;           /* White */
-    --color-bg-alt: #F5F5F7;       /* Soft Gray Background */
-    --color-accent: #0071E3;       /* Apple Blue */
-    --color-text-body: #6E6E73;    /* Secondary Text */
-    --color-border: #E5E5EA;       /* Subtle Border */
+    --color-primary: #1D1D1F;
+    /* Deep Charcoal */
+    --color-bg: #FFFFFF;
+    /* White */
+    --color-bg-alt: #F5F5F7;
+    /* Soft Gray Background */
+    --color-accent: #0071E3;
+    /* Apple Blue */
+    --color-text-body: #6E6E73;
+    /* Secondary Text */
+    --color-border: #E5E5EA;
+    /* Subtle Border */
     --color-white: #FFFFFF;
-    
+
     /* Typography */
     --font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     --font-heading-weight: 600;
-    
+
     /* Spacing & Layout */
     --container-width: 1080px;
-    --border-radius: 18px;         /* Larger, softer radius */
+    --border-radius: 18px;
+    /* Larger, softer radius */
     --header-height: 60px;
     --section-padding: 100px 0;
-    
+
     /* Transitions */
     --transition: all 0.3s ease;
 }
@@ -72,13 +79,19 @@ img {
 }
 
 /* --- Typography Helpers --- */
-h1, h2, h3, h4 {
+h1,
+h2,
+h3,
+h4 {
     font-weight: var(--font-heading-weight);
-    letter-spacing: -0.02em; /* Tighter letter spacing for modern look */
+    letter-spacing: -0.02em;
+    /* Tighter letter spacing for modern look */
     line-height: 1.2;
 }
 
-.text-center { text-align: center; }
+.text-center {
+    text-align: center;
+}
 
 .section-header {
     margin-bottom: 60px;
@@ -94,7 +107,8 @@ h1, h2, h3, h4 {
 }
 
 .section-desc {
-    font-size: 19px; /* Slightly larger for readability like Apple */
+    font-size: 19px;
+    /* Slightly larger for readability like Apple */
     color: var(--color-text-body);
 }
 
@@ -110,7 +124,8 @@ h1, h2, h3, h4 {
 .btn {
     display: inline-block;
     padding: 12px 24px;
-    border-radius: 980px; /* Pillow shape */
+    border-radius: 980px;
+    /* Pillow shape */
     font-size: 15px;
     font-weight: 500;
     cursor: pointer;
@@ -124,7 +139,8 @@ h1, h2, h3, h4 {
 }
 
 .btn-primary:hover {
-    background-color: #0077ED; /* Slightly lighter blue hover */
+    background-color: #0077ED;
+    /* Slightly lighter blue hover */
     transform: translateY(-1px);
     box-shadow: 0 4px 12px rgba(0, 113, 227, 0.2);
 }
@@ -151,7 +167,8 @@ h1, h2, h3, h4 {
 
 .link-arrow:hover {
     text-decoration: underline;
-    gap: 8px; /* Arrow moves slightly */
+    gap: 8px;
+    /* Arrow moves slightly */
 }
 
 /* --- Navbar --- */
@@ -159,7 +176,8 @@ h1, h2, h3, h4 {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background-color: rgba(255, 255, 255, 0.85); /* Glass effect */
+    background-color: rgba(255, 255, 255, 0.85);
+    /* Glass effect */
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
     border-bottom: 1px solid var(--color-border);
@@ -230,7 +248,8 @@ h1, h2, h3, h4 {
 /* --- Hero Section --- */
 .hero {
     position: relative;
-    height: 90vh; /* Almost full viewport */
+    height: 90vh;
+    /* Almost full viewport */
     min-height: 600px;
     display: flex;
     align-items: center;
@@ -246,7 +265,8 @@ h1, h2, h3, h4 {
     background-size: cover;
     background-position: center;
     z-index: -2;
-    transform: scale(1.05); /* Slight zoom for parallax feel later if needed */
+    transform: scale(1.05);
+    /* Slight zoom for parallax feel later if needed */
 }
 
 .hero-overlay {
@@ -255,7 +275,8 @@ h1, h2, h3, h4 {
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(0, 0, 0, 0.4); /* Dark overlay for text contrast */
+    background: rgba(0, 0, 0, 0.4);
+    /* Dark overlay for text contrast */
     z-index: -1;
 }
 
@@ -304,7 +325,8 @@ h1, h2, h3, h4 {
     width: 50px;
     height: 50px;
     background-color: var(--color-bg-alt);
-    border-radius: 50%; /* Circle */
+    border-radius: 50%;
+    /* Circle */
     display: flex;
     align-items: center;
     justify-content: center;
@@ -334,7 +356,8 @@ h1, h2, h3, h4 {
     background: var(--color-white);
     border-radius: var(--border-radius);
     overflow: hidden;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04); /* Soft premium shadow */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    /* Soft premium shadow */
     transition: var(--transition);
     border: 1px solid rgba(0, 0, 0, 0.05);
 }
@@ -357,7 +380,8 @@ h1, h2, h3, h4 {
 }
 
 .program-card:hover .card-image img {
-    transform: scale(1.05); /* Zoom effect on hover */
+    transform: scale(1.05);
+    /* Zoom effect on hover */
 }
 
 .program-card .card-content {
@@ -447,7 +471,8 @@ h1, h2, h3, h4 {
     margin-bottom: 12px;
 }
 
-.footer ul li a, .footer ul li {
+.footer ul li a,
+.footer ul li {
     color: var(--color-primary);
     display: flex;
     align-items: center;
@@ -486,18 +511,18 @@ h1, h2, h3, h4 {
     .hero-title {
         font-size: 48px;
     }
-    
+
     .gallery-grid {
         grid-template-columns: repeat(2, 1fr);
         grid-template-rows: auto;
     }
-    
+
     .item-large {
         grid-column: span 2;
         grid-row: span 1;
         height: 300px;
     }
-    
+
     .footer-top {
         grid-template-columns: 1fr;
         gap: 40px;
@@ -512,7 +537,7 @@ h1, h2, h3, h4 {
     .hamburger {
         display: block;
     }
-    
+
     .nav-menu {
         position: fixed;
         left: -100%;
@@ -525,11 +550,11 @@ h1, h2, h3, h4 {
         transition: 0.3s;
         border-top: 1px solid var(--color-border);
     }
-    
+
     .nav-menu.active {
         left: 0;
     }
-    
+
     .nav-link {
         font-size: 18px;
     }
